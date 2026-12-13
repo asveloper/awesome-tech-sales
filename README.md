@@ -19,7 +19,7 @@ This list focuses on the unique challenges of selling to a technical audience �
 ## Tech-Leader Contact Databases
 *Find CTOs, VPEs, and CIOs without scraping LinkedIn manually.*
 
-* **[CTORank](https://ctorank.com)** - 485,000+ verified tech-leader contacts — CTOs, VPs of Engineering, and CIOs — searchable by company, industry, and location.
+* **[CTORank](https://ctorank.com)** - 425,000+ tech-leader contacts with work emails — CTOs, VPs of Engineering, and CIOs — searchable by company, industry, and location.
 * [Apollo.io](https://apollo.io) - General B2B database with strong engineering-title coverage.
 * [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions) - Filter by tech-leadership titles and company tech stack.
 * [Cognism](https://cognism.com) - GDPR-compliant contact database with mobile coverage.
@@ -29,7 +29,7 @@ This list focuses on the unique challenges of selling to a technical audience �
 
 * [Stack Overflow Trends](https://insights.stackoverflow.com) - What technologies developers actually use.
 * [BuiltWith](https://builtwith.com) - Detect a target company's tech stack.
-* **[StackWho](https://stackwho.com)** - Look up any company's tech stack across 689,000+ companies, plus verified decision-maker emails — built for prospecting technical accounts.
+* **[StackWho](https://stackwho.com)** - Look up any company's tech stack across 689,000+ companies and export account lists by technology — built for targeting technical accounts.
 * [Wappalyzer](https://www.wappalyzer.com) - Technology profiling for prospecting.
 * [HG Insights](https://hginsights.com) - Enterprise tech-stack and IT-spend intelligence.
 
